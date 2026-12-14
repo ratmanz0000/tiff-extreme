@@ -1,0 +1,10 @@
+* text=auto
+*.rs text eol=lf
+*.toml text eol=lf
+tests/fuzz_images/** binary
+*.tiff binary
+*.tif binary
+*.bin binary
+*.pgm binary
+*.pbm binary
+*.ppm binary
